@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first eligible dimension is five. Theorem 17 covers four. The implication has B quantified inside the dimension quantifier. The eligible indices are finite and nonempty, so the sums and suprema represent the paper’s ordinary finite sums and maxima.",
+      "clause": "dimension-domain",
+      "conclusion": "Each eligible B is subject to the remaining hypotheses and conclusion. The implication has B quantified inside the dimension quantifier. The eligible indices are finite and nonempty, so the sums and suprema represent the paper’s ordinary finite sums and maxima.",
+      "definitions": "Fin d is the d-element cyclic index set, with arithmetic modulo d. The implication has B quantified inside the dimension quantifier. The eligible indices are finite and nonempty, so the sums and suprema represent the paper’s ordinary finite sums and maxima.",
+      "dependencies": "Section V p. 13 and Mathlib Fin and Matrix. The implication has B quantified inside the dimension quantifier. The eligible indices are finite and nonempty, so the sums and suprema represent the paper’s ordinary finite sums and maxima.",
+      "hypotheses": "4 < d imposes the exact lower bound. The implication has B quantified inside the dimension quantifier. The eligible indices are finite and nonempty, so the sums and suprema represent the paper’s ordinary finite sums and maxima.",
+      "nonvacuity": "The identity matrix is a circulant bracelet matrix for each eligible d. The implication has B quantified inside the dimension quantifier. The eligible indices are finite and nonempty, so the sums and suprema represent the paper’s ordinary finite sums and maxima.",
+      "quantifiers": "All integer dimensions greater than four and all real square matrices of that order. The implication has B quantified inside the dimension quantifier. The eligible indices are finite and nonempty, so the sums and suprema represent the paper’s ordinary finite sums and maxima.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the question in arXiv:2101.11288v1 (submitted 27 Jan 2021), §V, p. 13. Theorem 17 establishes equality in dimension four. TrureTuring supplies the later kernel-checked dimension-12 counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero entries are permitted by nonnegativity. Bistochastic membership is precisely the conjunction of nonnegative entries, sum across every row equal to one, and sum down every column equal to one. This permits sparse matrices, including the identity and the counterexample with entries 1/6 and zero.",
+      "clause": "bistochastic-domain",
+      "conclusion": "The test concerns precisely real bistochastic matrices. Bistochastic membership is precisely the conjunction of nonnegative entries, sum across every row equal to one, and sum down every column equal to one. This permits sparse matrices, including the identity and the counterexample with entries 1/6 and zero.",
+      "definitions": "Mathlib mem_doublyStochastic_iff_sum identifies membership with entrywise nonnegativity and row and column sums equal to one.",
+      "dependencies": "Definition 1 and Eq. (3), p. 3. Bistochastic membership is precisely the conjunction of nonnegative entries, sum across every row equal to one, and sum down every column equal to one. This permits sparse matrices, including the identity and the counterexample with entries 1/6 and zero.",
+      "hypotheses": "Bistochasticity is a conjunct of IsBracelet. Bistochastic membership is precisely the conjunction of nonnegative entries, sum across every row equal to one, and sum down every column equal to one. This permits sparse matrices, including the identity and the counterexample with entries 1/6 and zero.",
+      "nonvacuity": "Identity and flat matrices satisfy the row and column sums. Bistochastic membership is precisely the conjunction of nonnegative entries, sum across every row equal to one, and sum down every column equal to one. This permits sparse matrices, including the identity and the counterexample with entries 1/6 and zero.",
+      "quantifiers": "Every matrix entry, row and column is included. Bistochastic membership is precisely the conjunction of nonnegative entries, sum across every row equal to one, and sum down every column equal to one. This permits sparse matrices, including the identity and the counterexample with entries 1/6 and zero.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the question in arXiv:2101.11288v1 (submitted 27 Jan 2021), §V, p. 13. Theorem 17 establishes equality in dimension four. TrureTuring supplies the later kernel-checked dimension-12 counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All cyclic offsets including zero occur. The invariance follows from (j+l)-k = j-(k-l) in the cyclic group of residues. Conversely, choosing the shift l=j with initial row zero gives B(j,k)=B(0,k-j), so every source circulant is represented by the vector v.",
+      "clause": "circulant",
+      "conclusion": "The same circulant class is selected by the original formula and the offset vector. The invariance follows from (j+l)-k = j-(k-l) in the cyclic group of residues. Conversely, choosing the shift l=j with initial row zero gives B(j,k)=B(0,k-j), so every source circulant is represented by the vector v.",
+      "definitions": "Mathlib Matrix.circulant v has entries v(i-j). The source equation implies B(i,j)=B(0,j-i), so v(t)=B(0,-t). Conversely the offset formula implies the displayed invariance.",
+      "dependencies": "Definition 5, Eq. (7), p. 4 and Matrix.circulant_apply. The invariance follows from (j+l)-k = j-(k-l) in the cyclic group of residues. Conversely, choosing the shift l=j with initial row zero gives B(j,k)=B(0,k-j), so every source circulant is represented by the vector v.",
+      "hypotheses": "IsCirculant B is required of the real matrix B. The invariance follows from (j+l)-k = j-(k-l) in the cyclic group of residues. Conversely, choosing the shift l=j with initial row zero gives B(j,k)=B(0,k-j), so every source circulant is represented by the vector v.",
+      "nonvacuity": "The identity is circulant. The invariance follows from (j+l)-k = j-(k-l) in the cyclic group of residues. Conversely, choosing the shift l=j with initial row zero gives B(j,k)=B(0,k-j), so every source circulant is represented by the vector v.",
+      "quantifiers": "All cyclic indices in Fin d are included. The invariance follows from (j+l)-k = j-(k-l) in the cyclic group of residues. Conversely, choosing the shift l=j with initial row zero gives B(j,k)=B(0,k-j), so every source circulant is represented by the vector v.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the question in arXiv:2101.11288v1 (submitted 27 Jan 2021), §V, p. 13. Theorem 17 establishes equality in dimension four. TrureTuring supplies the later kernel-checked dimension-12 counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equal columns are excluded only as indices of the same column. Zero products contribute zero.",
+      "clause": "column-bracelet",
+      "conclusion": "The column inequality (9a) holds for every distinct column pair. For a fixed distinct pair of columns, the d nonnegative lengths sqrt(B(j,k) B(j,l)) appear in both sides of inequality (9a). The finite maximum is taken over these same d entries. Distinct column indices are quantified in IsBracelet.",
+      "definitions": "The indexed real supremum over nonempty finite Fin d is the maximum. Each summand is the source square-root product.",
+      "dependencies": "Definition 7, Eq. (9a), p. 4. For a fixed distinct pair of columns, the d nonnegative lengths sqrt(B(j,k) B(j,l)) appear in both sides of inequality (9a). The finite maximum is taken over these same d entries. Distinct column indices are quantified in IsBracelet.",
+      "hypotheses": "Bistochasticity gives nonnegative entries. The quantified implication uses k ≠ l. For a fixed distinct pair of columns, the d nonnegative lengths sqrt(B(j,k) B(j,l)) appear in both sides of inequality (9a). The finite maximum is taken over these same d entries. Distinct column indices are quantified in IsBracelet.",
+      "nonvacuity": "For the identity the products for distinct columns all vanish. For a fixed distinct pair of columns, the d nonnegative lengths sqrt(B(j,k) B(j,l)) appear in both sides of inequality (9a). The finite maximum is taken over these same d entries. Distinct column indices are quantified in IsBracelet.",
+      "quantifiers": "Every distinct column pair k,l and every row j in Fin d. For a fixed distinct pair of columns, the d nonnegative lengths sqrt(B(j,k) B(j,l)) appear in both sides of inequality (9a). The finite maximum is taken over these same d entries. Distinct column indices are quantified in IsBracelet.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the question in arXiv:2101.11288v1 (submitted 27 Jan 2021), §V, p. 13. Theorem 17 establishes equality in dimension four. TrureTuring supplies the later kernel-checked dimension-12 counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The symmetry of each inequality makes ordered-pair repetition harmless. Zero products contribute zero. For a fixed distinct pair of rows, the d nonnegative lengths sqrt(B(j,l) B(k,l)) appear in both sides of inequality (9b). The finite maximum is taken over these same d entries. Distinct row indices are quantified in IsBracelet.",
+      "clause": "row-bracelet",
+      "conclusion": "The row inequality (9b) holds for every distinct row pair. For a fixed distinct pair of rows, the d nonnegative lengths sqrt(B(j,l) B(k,l)) appear in both sides of inequality (9b). The finite maximum is taken over these same d entries. Distinct row indices are quantified in IsBracelet.",
+      "definitions": "The indexed real supremum over Fin d is the maximum. The sum traverses all columns. For a fixed distinct pair of rows, the d nonnegative lengths sqrt(B(j,l) B(k,l)) appear in both sides of inequality (9b). The finite maximum is taken over these same d entries. Distinct row indices are quantified in IsBracelet.",
+      "dependencies": "Definition 7, Eq. (9b), p. 4. For a fixed distinct pair of rows, the d nonnegative lengths sqrt(B(j,l) B(k,l)) appear in both sides of inequality (9b). The finite maximum is taken over these same d entries. Distinct row indices are quantified in IsBracelet.",
+      "hypotheses": "Bistochasticity and the row-pair hypothesis j ≠ k. For a fixed distinct pair of rows, the d nonnegative lengths sqrt(B(j,l) B(k,l)) appear in both sides of inequality (9b). The finite maximum is taken over these same d entries. Distinct row indices are quantified in IsBracelet.",
+      "nonvacuity": "For the identity the products for distinct rows all vanish. For a fixed distinct pair of rows, the d nonnegative lengths sqrt(B(j,l) B(k,l)) appear in both sides of inequality (9b). The finite maximum is taken over these same d entries. Distinct row indices are quantified in IsBracelet.",
+      "quantifiers": "Every distinct row pair j,k and every column l in Fin d. For a fixed distinct pair of rows, the d nonnegative lengths sqrt(B(j,l) B(k,l)) appear in both sides of inequality (9b). The finite maximum is taken over these same d entries. Distinct row indices are quantified in IsBracelet.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the question in arXiv:2101.11288v1 (submitted 27 Jan 2021), §V, p. 13. Theorem 17 establishes equality in dimension four. TrureTuring supplies the later kernel-checked dimension-12 counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unitary matrix may have zero entries and can be any unitary of order d. The witness is a square complex matrix of order d satisfying both unitary orthogonality identities. Mathlib matrix equality with Matrix.of gives exactly the entrywise squared-modulus relation for every pair of cyclic indices. The existence claim has no additional symmetry condition on this witness.",
+      "clause": "unitary-lift",
+      "conclusion": "Existence of a unitary lift with the required squared moduli is exactly Definition 4. Unitary orthogonality gives the reverse inclusion in the equivalent class equality.",
+      "definitions": "The complex norm is the absolute value. Matrix equality is entrywise equality, and membership in the complex matrix unitary group expresses unitarity.",
+      "dependencies": "Definition 4 p. 3, Definition 7 p. 4 and Section V p. 13. Conjecture 19 is the separate circulant-unitary lift problem.",
+      "hypotheses": "The circulant and bracelet predicates constrain B. The witness is a square complex matrix of order d satisfying both unitary orthogonality identities. Mathlib matrix equality with Matrix.of gives exactly the entrywise squared-modulus relation for every pair of cyclic indices. The existence claim has no additional symmetry condition on this witness.",
+      "nonvacuity": "The identity has itself as a lift. The pinned counterexample has no such lift. The witness is a square complex matrix of order d satisfying both unitary orthogonality identities. Mathlib matrix equality with Matrix.of gives exactly the entrywise squared-modulus relation for every pair of cyclic indices. The existence claim has no additional symmetry condition on this witness.",
+      "quantifiers": "Every eligible B satisfying the two hypotheses has an existential lift ranging over all complex matrices in the unitary group.",
+      "scope_and_credit": "Grzegorz Rajchel-Mieldzioć, Kamil Korzekwa, Zbigniew Puchała and Karol Życzkowski posed the question in arXiv:2101.11288v1 (submitted 27 Jan 2021), §V, p. 13. Theorem 17 establishes equality in dimension four. TrureTuring supplies the later kernel-checked dimension-12 counterexample.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9406c05733c80c333ad7601393e8e99c86b7462811633bd92a55d62db8efdfbd",
+  "repository": "lean4human/L4H-20261209-021829-3A0D-CirculantBraceletSufficiency",
+  "reviewer_operation": "site-review-s1CMrxnryzDxtMOWOEMqUhtUXEI_mStNcOF1ctt08SA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All source clauses are represented in the frozen manuscript and Target.lean, with the same dimension domain, bistochasticity, cyclic-index invariance, both bracelet inequalities, and existence of a complex unitary with the specified squared moduli. Orthogonality proves the reverse inclusion, so the target is equivalent to the class equality. The v1 paper and submission history establish the authors and date. The independently compiled pinned declaration proves the negation of the entire universal claim by a dimension-12 counterexample.",
+  "source_digest": "b4a58d2810f9edf2d375d0c1d2ddd88609607e2fff1cb98f9119e7ebfe182ef6",
+  "target_id": "proposition"
+}
