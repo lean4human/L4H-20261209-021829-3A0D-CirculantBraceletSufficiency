@@ -9,5 +9,36 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-021829-3A0D-CirculantBraceletSufficiency",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer dimension $d>4$, let $B$ be a real $d\\times d$ circulant bistochastic matrix that satisfies both the column and row bracelet conditions. Must there exist a complex unitary matrix $U$ with $B_{jk}=|U_{jk}|^2$ for every $j,k$?\n\nEquivalently, is $\\mathcal{C}_d\\cap\\mathcal{L}_d=\\mathcal{C}_d\\cap\\mathcal{U}_d$ for every $d>4$? Here $\\mathcal{C}_d$, $\\mathcal{L}_d$, and $\\mathcal{U}_d$ are the sets of circulant, bracelet, and unistochastic matrices, respectively. The inclusion $\\mathcal{C}_d\\cap\\mathcal{U}_d\\subseteq\\mathcal{C}_d\\cap\\mathcal{L}_d$ follows from Definitions 4 and 7 and orthogonality of the rows and columns of $U$. The lift in this question ranges over all complex unitary matrices. Conjecture 19 separately asks whether a circulant $B$ already in $\\mathcal{U}_d$ admits a circulant unitary lift.",
+          "title": "Do bracelet conditions imply unistochasticity for circulant bistochastic matrices in dimensions greater than four?",
+          "value": "The bracelet inequalities test whether each individual pair of rows or columns can be made orthogonal. The question asks whether those pairwise tests guarantee that a single choice of phases works for the entire circulant matrix."
+        },
+        "zh": {
+          "statement": "对每个整数维数 $d>4$，设 $B$ 为实 $d\\times d$ 循环双随机矩阵，且满足列和行的链环条件。是否必存在复酉矩阵 $U$，使所有 $j,k$ 都满足 $B_{jk}=|U_{jk}|^2$？\n\n等价地，对每个 $d>4$，是否有 $\\mathcal{C}_d\\cap\\mathcal{L}_d=\\mathcal{C}_d\\cap\\mathcal{U}_d$？其中 $\\mathcal{C}_d$、$\\mathcal{L}_d$ 和 $\\mathcal{U}_d$ 分别表示循环矩阵、链环矩阵和酉随机矩阵的集合。由定义 4、定义 7 及 $U$ 的行、列正交性可得 $\\mathcal{C}_d\\cap\\mathcal{U}_d\\subseteq\\mathcal{C}_d\\cap\\mathcal{L}_d$。本题的提升从所有复酉矩阵中选取。猜想 19 另问已经属于 $\\mathcal{U}_d$ 的循环矩阵 $B$ 是否有循环酉提升。",
+          "title": "维数大于四时循环矩阵的链环条件是否保证酉随机性",
+          "value": "链环不等式逐对检验行或列能否通过选取相位达到正交。本题问这些逐对条件能否保证存在一组相位，使整个循环矩阵的各行和各列同时满足酉性要求。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Grzegorz Rajchel-Mieldzioć",
+          "Kamil Korzekwa",
+          "Zbigniew Puchała",
+          "Karol Życzkowski"
+        ],
+        "locator": "arXiv:2101.11288v1, Section V, p. 13, final paragraph, the question about bracelet sufficiency on circulant matrices for d > 4. See Eq. (3), Definitions 4, 5, and 7, and Eqs. (7), (9a), and (9b), pp. 3–4.",
+        "path": "README.md",
+        "prior_credit": "Rajchel-Mieldzioć, Korzekwa, Puchała and Życzkowski posed the higher-dimensional question in Section V and proved the circulant equality at d = 4 in Theorem 17. Their low-dimensional discussion gives sufficiency for d = 2 and d = 3. The cited TrureTuring result formally refutes the universal d > 4 statement with a dimension-twelve circulant bracelet matrix that admits no complex unitary realization.",
+        "revision": "6fc5aeb51037e5f449ce43f764b983f3f191a5c9",
+        "sha256": "b4a58d2810f9edf2d375d0c1d2ddd88609607e2fff1cb98f9119e7ebfe182ef6"
+      },
+      "state": "preparing",
+      "target_digest": "8f48056b460abd1bd17bd1ebb9a207a5e7fb9b2d0492af2edd1bd7d200b40ff1"
+    }
+  }
 }
